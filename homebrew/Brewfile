@@ -1,4 +1,6 @@
 tap "hashicorp/tap"
+tap "anomalyco/tap"
+tap "voidzero-dev/vite-plus", "https://github.com/voidzero-dev/vite-plus"
 
 brew "ripgrep"
 brew "thefuck"
@@ -13,3 +15,5 @@ brew "terraform"
 brew "zellij"
 brew "derailed/k9s/k9s"
 brew "bat"
+brew "anomalyco/tap/opencode-v2"
+brew "vite-plus"
