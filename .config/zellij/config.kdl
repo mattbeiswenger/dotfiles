@@ -283,7 +283,24 @@ load_plugins {
 // Choose the theme that is specified in the themes section.
 // Default: default
 // 
-theme "kanagawa"
+theme "kanagawa-dragon"
+
+// Match Ghostty's Kanagawa Dragon palette.
+themes {
+    kanagawa-dragon {
+        fg "#c5c9c5"
+        bg "#181616"
+        black "#181616"
+        red "#c4746e"
+        green "#8a9a7b"
+        yellow "#c4b28a"
+        blue "#8ba4b0"
+        magenta "#a292a3"
+        cyan "#8ea4a2"
+        white "#c8c093"
+        orange "#b6927b"
+    }
+}
  
 // Choose the base input mode of zellij.
 // Default: normal
@@ -328,7 +345,7 @@ default_mode "normal"
 //   - true (default, enabled)
 //   - false
 // 
-// pane_frames false
+pane_frames false
  
 // When attaching to an existing session with other users,
 // should the session be mirrored (true)
