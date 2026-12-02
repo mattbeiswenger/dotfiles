@@ -1,0 +1,10 @@
+{
+  "trustedtaps": [
+    "hashicorp/tap"
+  ],
+  "trustedformulae": [
+    "anomalyco/tap/opencode-v2",
+    "hashicorp/tap/terraform",
+    "https://github.com/voidzero-dev/vite-plus/vp"
+  ]
+}
