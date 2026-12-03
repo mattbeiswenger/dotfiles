@@ -11,7 +11,7 @@
 ```bash
 git clone git@github.com:mattbeiswenger/dotfiles.git
 brew bundle --file=dotfiles/homebrew/Brewfile
-stow dotfiles
+cd dotfiles && stow .
 ```
 
 Add the following to your `.zshrc`:

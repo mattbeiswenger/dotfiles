@@ -1,5 +1,6 @@
 tap "hashicorp/tap"
 tap "anomalyco/tap"
+tap "derailed/k9s", trusted: true
 tap "voidzero-dev/vite-plus", "https://github.com/voidzero-dev/vite-plus"
 
 brew "ripgrep"
@@ -17,3 +18,4 @@ brew "derailed/k9s/k9s"
 brew "bat"
 brew "anomalyco/tap/opencode-v2"
 brew "vite-plus"
+brew "glow"
