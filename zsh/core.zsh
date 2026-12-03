@@ -1,3 +1,6 @@
+# --- xdg ---
+export XDG_CONFIG_HOME="$HOME/.config"
+
 # --- zsh --- 
 export ZSH="$HOME/.oh-my-zsh"
 
@@ -11,10 +14,13 @@ plugins=(
   mvn
 )
 
+# Docker CLI completions (must be on fpath before oh-my-zsh runs compinit)
+fpath=($HOME/.docker/completions $fpath)
+
 source $ZSH/oh-my-zsh.sh
 
 # --- homebrew ---
-export HOMEBREW_BUNDLE_FILE="$HOME/homebrew/Brewfile"
+export HOMEBREW_BUNDLE_FILE="$XDG_CONFIG_HOME/homebrew/Brewfile"
 
 # --- eza ---
 alias ls="eza --oneline"
@@ -37,7 +43,6 @@ source <(kubectl completion zsh)
 alias krollout='f() { kubectl rollout restart deployment/"$1" && kubectl rollout status deployment/"$1"; }; f'
 
 # --- nvim ---
-export XDG_CONFIG_HOME="$HOME"
 alias vim="nvim"
 alias v="nvim"
 
